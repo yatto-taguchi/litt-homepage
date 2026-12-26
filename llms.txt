@@ -1,0 +1,46 @@
+# Litt Hair Design（リット）
+
+> 岡山県津山市の美容室。全席半個室、日本庭園を望むシャンプースペース。「都市レベル以上の技術と体験を、津山で。」がコンセプト。
+
+## 店舗情報
+
+- 店名: Litt Hair Design（Litt）
+- 住所: 〒708-0002 岡山県津山市上河原170-3
+- 電話: 0868-35-3288
+- 営業時間: 9:00〜19:00（火〜日）
+- 定休日: 月曜日
+- 駐車場: 22台
+- アクセス: 津山駅から車で10分。鶴山通り沿い、ノースランドマルイから徒歩1分
+
+## 予約
+
+- ホットペッパービューティー: https://beauty.hotpepper.jp/slnH000374679/
+- 店舗公式LINE: https://page.line.me/ler1627f
+- 電話: 0868-35-3288（9:00〜19:00／月曜定休）
+
+## メニュー料金（目安、ロング料金あり）
+
+- カット（marbbシャンプー込）: ¥5,500
+- カラーカット: ¥12,100〜
+- カラーのみ: ¥7,150〜
+- ダブルカラー: ¥13,200〜
+- カット＋パーマ: ¥12,100
+- 最新のクーポン・メニューはホットペッパービューティーで確認
+
+## 主要ページ
+
+- トップ: https://litt-homepage.vercel.app/
+- コンセプト: https://litt-homepage.vercel.app/concept
+- メニュー・料金: https://litt-homepage.vercel.app/menu
+- スタイルギャラリー: https://litt-homepage.vercel.app/style
+- スタッフ紹介: https://litt-homepage.vercel.app/staff
+- アクセス: https://litt-homepage.vercel.app/access
+- リクルート: https://litt-homepage.vercel.app/recruit
+- 美容師様（プロの方）専用: https://litt-homepage.vercel.app/pro
+
+## リクルート
+
+- 募集職種: スタイリスト／アシスタント（新卒OK・中途OK）
+- アシスタント月給20万円〜、スタイリストは技術力・経験で相談可
+- 社会保険完備、週休2日制、有給休暇取得可能、営業中のレッスンあり
+- 見学だけでも歓迎。応募は電話・LINE・メールから
