@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://litt-homepage.vercel.app/sitemap.xml
+Sitemap: https://litt-design.jp/sitemap.xml
