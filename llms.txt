@@ -29,14 +29,14 @@
 
 ## 主要ページ
 
-- トップ: https://litt-homepage.vercel.app/
-- コンセプト: https://litt-homepage.vercel.app/concept
-- メニュー・料金: https://litt-homepage.vercel.app/menu
-- スタイルギャラリー: https://litt-homepage.vercel.app/style
-- スタッフ紹介: https://litt-homepage.vercel.app/staff
-- アクセス: https://litt-homepage.vercel.app/access
-- リクルート: https://litt-homepage.vercel.app/recruit
-- 美容師様（プロの方）専用: https://litt-homepage.vercel.app/pro
+- トップ: https://litt-design.jp/
+- コンセプト: https://litt-design.jp/concept
+- メニュー・料金: https://litt-design.jp/menu
+- スタイルギャラリー: https://litt-design.jp/style
+- スタッフ紹介: https://litt-design.jp/staff
+- アクセス: https://litt-design.jp/access
+- リクルート: https://litt-design.jp/recruit
+- 美容師様（プロの方）専用: https://litt-design.jp/pro
 
 ## リクルート
 
