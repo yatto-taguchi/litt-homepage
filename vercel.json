@@ -1,7 +1,8 @@
 {
   "cleanUrls": true,
+  "trailingSlash": false,
   "redirects": [
     { "source": "/wp1", "destination": "/", "permanent": true },
-    { "source": "/wp1/:path*", "destination": "/", "permanent": true }
+    { "source": "/wp1/(.*)", "destination": "/", "permanent": true }
   ]
 }
